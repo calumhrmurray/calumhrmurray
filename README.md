@@ -20,8 +20,3 @@ consortium, the DESC collaboration and the UNIONS collaboration.
   arbitrary spin quantities to Arnaud de Mattia's GPU pair counting code. That's what you
   need to correlate galaxy shapes with galaxy positions, and it runs about a hundred times
   faster than the CPU codes I was using.
-
-### Not here
-
-Most of what I write lives in collaboration repositories, or in private ones holding
-catalogues and results that aren't public yet. 
